@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الكلية التكنولوجية المطرية - الصفحة الرئيسية</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="loading-state">
+
+    <!-- القائمة الجانبية المخفية -->
+    <aside class="sidebar offcanvas-sidebar" id="mainSidebar">
+        <div class="sidebar-header">
+            <img src="صور الموقع/images.jpg" alt="شعار الكلية" class="college-logo">
+            <button class="close-btn" id="closeSidebar"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <ul class="side-menu cascade-menu">
+            <li class="active"><a href="#"><i class="fa-solid fa-house"></i> الصفحة الرئيسية</a></li>
+            <li><a href="#">عن الكلية</a></li>
+            <li><a href="#">الأقسام (تشغيل معادن والمزيد)</a></li>
+            <li><a href="#">شؤون الطلاب</a></li>
+            <li><a href="#">الأخبار والفعاليات</a></li>
+            <li><a href="#">الخدمات الإلكترونية</a></li>
+            <li><a href="#">تواصل معنا</a></li>
+            <li><a href="#">تسجيل الدخول</a></li>
+            <li class="english-link"><a href="#">English</a></li>
+        </ul>
+    </aside>
+
+    <!-- طبقة التظليل عند فتح القائمة -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <div class="page-layout">
+        <main class="main-content">
+            
+            <section class="hero-section" id="heroBg">
+                <div class="top-nav">
+                    <!-- زر الثلاث شرط لفتح القائمة -->
+                    <div class="hamburger-icon cascade-item" id="menuToggleBtn">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                    <a href="#" class="top-link cascade-item"><i class="fa-solid fa-arrow-right-to-bracket"></i> تسجيل الدخول</a>
+                    <a href="#" class="top-link cascade-item"><i class="fa-solid fa-magnifying-glass"></i> بحث</a>
+                </div>
+
+                <div class="hero-title-area">
+                    <div class="full-ring-gradient" id="animatedRing"></div>
+                    <div class="text-wrapper" id="animatedText">
+                        <h1 class="main-title">الكلية التكنولوجية المطرية</h1>
+                        <h3 class="sub-title">AL-MATARIA INDUSTRIAL TECHNICAL INSTITUTE</h3>
+                    </div>
+                </div>
+            </section>
+
+            <section class="six-buttons-section cascade-item">
+                <div class="colorful-btn blue-btn">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>المعهد الفني<br>الصناعي بالمطرية</span>
+                </div>
+                <div class="colorful-btn orange-btn">
+                    <i class="fa-solid fa-calculator"></i>
+                    <span>المعهد الفني التجاري<br>بالمطرية</span>
+                </div>
+                <div class="colorful-btn green-btn">
+                    <i class="fa-solid fa-wrench"></i>
+                    <span>المعهد الفني<br>الصناعي بشبرا</span>
+                </div>
+                <div class="colorful-btn purple-btn">
+                    <i class="fa-solid fa-money-bill-wave"></i>
+                    <span>المعهد الفني التجاري<br>بشبرا</span>
+                </div>
+                <div class="colorful-btn yellow-btn">
+                    <i class="fa-solid fa-tree"></i>
+                    <span>المعهد الفني للسياحة<br>والفنادق بالمطرية</span>
+                </div>
+                <div class="colorful-btn red-btn">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <span>المعهد الفني للرى<br>والصرف والمساحة<br>بالمطرية</span>
+                </div>
+            </section>
+
+            <section class="news-section cascade-item">
+                <div class="news-header">
+                    <h2>أحدث الأخبار والإعلانات</h2>
+                    <div class="pagination">
+                        <span id="prevPageBtn" class="nav-arrow">&lt;</span> 
+                        <span id="pageNumberDisplay">1</span> 
+                        <span id="nextPageBtn" class="nav-arrow">&gt;</span>
+                    </div>
+                </div>
+
+                <!-- حاوية الأخبار -->
+                <div class="news-grid" id="newsContainer">
+                    
+                    <div class="news-card news-item">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="ورشة عمل للسياحة والفنادق">
+                        <div class="news-info">
+                            <h4>ورشة عمل تدريبية للسياحة<br>والفنادق بالمطرية</h4>
+                            <p class="news-tag">ورشة المشمول</p>
+                        </div>
+                    </div>
+                    
+                    <div class="news-card news-item">
+                        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="ورشة عمل هندسية">
+                        <div class="news-info">
+                            <h4>ورشة عمل تدريبية<br>بالمعهد الصناعي بشبرا</h4>
+                            <p class="news-tag">ورشة عمل</p>
+                        </div>
+                    </div>
+                    
+                    <div class="news-card news-item">
+                        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="المعهد التجاري">
+                        <div class="news-info">
+                            <h4>المعهد الفني التجاري<br>بشبرا</h4>
+                            <p class="news-tag">تدريب تكنولوجي</p>
+                        </div>
+                    </div>
+                    
+                    <div class="news-card news-item">
+                        <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="المعهد الصناعي">
+                        <div class="news-info">
+                            <h4>المعهد الفني التكنولوجي<br>الصناعي بالمطرية</h4>
+                            <p class="news-tag">أخبار الأقسام</p>
+                        </div>
+                    </div>
+
+                    <div class="news-card news-item" style="display: none;">
+                        <img src="https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="مشاريع تخرج تشغيل معادن">
+                        <div class="news-info">
+                            <h4>مشاريع التخرج 2026<br>قسم الصناعات</h4>
+                            <p class="news-tag">إعلان أكاديمي</p>
+                        </div>
+                    </div>
+                    
+                    <div class="news-card news-item" style="display: none;">
+                        <img src="https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="تصميم ميكانيكي">
+                        <div class="news-info">
+                            <h4>مسابقة التصميم الميكانيكي<br>باستخدام SolidWorks</h4>
+                            <p class="news-tag">فعالية طلابية</p>
+                        </div>
+                    </div>
+                    
+                    <div class="news-card news-item" style="display: none;">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="ملتقى توظيف">
+                        <div class="news-info">
+                            <h4>ندوة توظيف الشركات<br>وتأهيل الخريجين لسوق العمل</h4>
+                            <p class="news-tag">ملتقى توظيف</p>
+                        </div>
+                    </div>
+                    
+                    <div class="news-card news-item" style="display: none;">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="سيرفرات البوابة">
+                        <div class="news-info">
+                            <h4>تطوير البوابة الإلكترونية<br>للنتائج وتحديث السيرفرات</h4>
+                            <p class="news-tag">أخبار تقنية</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <footer class="main-footer">
+                <div class="footer-columns">
+                    <div class="footer-col">
+                        <h4>شؤون الطلاب</h4>
+                        <ul>
+                            <li><a href="#">شؤون الطلاب</a></li>
+                            <li><a href="#">الأخبار والفعاليات</a></li>
+                            <li><a href="#">الخدمات الإلكترونية</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Contact Us</h4>
+                        <ul>
+                            <li><a href="#">من نحن</a></li>
+                            <li><a href="#">عن الكلية</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#">Government</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">Location Map</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>الصفحة الرسمية للكلية التكنولوجية المطرية</p>
+                    <div class="social-icons">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-youtube"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
